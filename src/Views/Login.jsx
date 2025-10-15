@@ -34,7 +34,7 @@ export default function Login() {
   return (
     <div className="login-container">
       <div className="login-header">
-        <img src="/logo.png" alt="Logo" />
+        <img src="/logo.png" alt="Log" />
         <h2>Clon de WhatsApp</h2>
       </div>
 
