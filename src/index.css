@@ -7,7 +7,6 @@ body {
   height: 100vh;
   display: flex;
   flex-direction: column;
-  /* ahora la imagen/título y el formulario van en columna */
   justify-content: center;
   align-items: center;
   background-image: linear-gradient(to bottom, rgb(44, 209, 44), rgb(47, 177, 220));
